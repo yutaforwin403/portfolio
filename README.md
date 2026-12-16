@@ -1,6 +1,6 @@
 # Portfolio – Samet Işık
 
-Demo projects: website testing, Python automation and desktop apps. Every project has its own README, sample data and automated tests.
+Demo projects: QA testing, Python automation, desktop apps, websites and JavaScript tools. Every project has its own README, sample data and automated tests.
 
 ## QA Testing
 
@@ -24,7 +24,23 @@ Demo projects: website testing, Python automation and desktop apps. Every projec
 | [PDF Toolkit](desktop-apps/pdf-toolkit/) | Merge, extract, split and rotate PDFs offline — files never leave the computer | Python · CustomTkinter · pypdf |
 | [Invoice Maker](desktop-apps/invoice-maker/) | Create professional PDF invoices with auto numbering, tax and discount | Python · CustomTkinter · ReportLab |
 
-_More coming soon: websites, JavaScript tools, Discord bots._
+## Websites
+
+| Project | What it does | Tech |
+|---------|--------------|------|
+| [Cafe Landing Page](websites/cafe-landing/) | Responsive one-page site with mobile menu, menu cards, reviews and newsletter form | HTML · CSS · JavaScript |
+| [Appointment Booking System](websites/php-booking/) | Online booking with free-slot picker, validation and an admin panel to confirm/cancel | PHP 8 · SQLite · CSRF/XSS protection |
+| [Restaurant Menu](websites/restaurant-menu/) | Interactive menu with category tabs, diet filters, search and a live order total | HTML · CSS · JavaScript |
+
+## JavaScript / TypeScript
+
+| Project | What it does | Tech |
+|---------|--------------|------|
+| [Page Inspector (Chrome extension)](javascript/page-inspector/) | One-click QA check of any page: SEO, accessibility, broken images/links, score out of 100 | JavaScript · Chrome Extensions (MV3) |
+| [End-to-End Test Suite](javascript/e2e-tests/) | 37 automated browser tests (desktop + mobile) for the websites above; found and fixed 2 real bugs | Playwright · TypeScript |
+| [Kanban Task Board](javascript/kanban-board/) | Drag-and-drop task board with WIP limit, priorities, due dates and local saving | TypeScript · Drag & Drop API |
+
+_More coming soon: Discord bots._
 
 ---
 *Projects are built with the help of AI coding tools; I review, run and test everything myself.*

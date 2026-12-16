@@ -1,0 +1,38 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Olive &amp; Ember – Menu</title>
+  <link rel="stylesheet" href="menu.css">
+</head>
+<body>
+  <header class="hero">
+    <div class="brand"><span class="mark">O</span> Olive &amp; Ember</div>
+    <h1>Our menu</h1>
+    <p>Mediterranean kitchen · wood-fired since 2014</p>
+  </header>
+
+  <main class="container">
+    <div class="toolbar">
+      <div class="tabs" role="tablist" id="tabs"></div>
+      <div class="filters">
+        <input id="search" type="search" placeholder="Search dishes…" aria-label="Search dishes">
+        <label class="toggle"><input type="checkbox" id="veg"> <span>Vegetarian</span></label>
+        <label class="toggle"><input type="checkbox" id="gf"> <span>Gluten-free</span></label>
+      </div>
+    </div>
+    <p class="count" id="count" aria-live="polite"></p>
+    <section class="menu" id="menu"></section>
+  </main>
+
+  <aside class="order" id="order">
+    <div class="order-head"><h2>Your order</h2><span id="order-count" class="badge">0</span></div>
+    <ul id="order-list"></ul>
+    <div class="order-total"><span>Total</span><strong id="order-total">$0.00</strong></div>
+  </aside>
+
+  <footer>Demo website made for a portfolio · prices are examples</footer>
+  <script src="menu.js"></script>
+</body>
+</html>

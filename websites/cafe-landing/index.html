@@ -1,0 +1,104 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Moss &amp; Bean – Specialty Coffee</title>
+  <meta name="description" content="Moss & Bean is a small specialty coffee shop: fresh roasts, homemade pastries and a quiet place to work.">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <header class="nav">
+    <a href="index.html" class="logo"><span class="logo-mark">M</span> Moss &amp; Bean</a>
+    <button class="nav-toggle" aria-label="Open menu" aria-expanded="false">☰</button>
+    <nav class="nav-links" id="nav-links">
+      <a href="#menu">Menu</a>
+      <a href="#about">About</a>
+      <a href="#reviews">Reviews</a>
+      <a href="#visit" class="btn btn-small">Visit us</a>
+    </nav>
+  </header>
+
+  <main>
+    <section class="hero">
+      <div class="hero-text">
+        <span class="tag">● Open today 07:30 – 19:00</span>
+        <h1>Slow coffee for <em>busy</em> people.</h1>
+        <p>Small-batch roasts, homemade pastries and a quiet corner to get things done. Order ahead and skip the line.</p>
+        <div class="hero-actions">
+          <a href="#menu" class="btn">See the menu</a>
+          <a href="#visit" class="btn btn-ghost">Find us</a>
+        </div>
+        <ul class="stats">
+          <li><strong>4.9★</strong><span>320 reviews</span></li>
+          <li><strong>12</strong><span>single origins</span></li>
+          <li><strong>Free</strong><span>fast Wi-Fi</span></li>
+        </ul>
+      </div>
+      <div class="hero-art" aria-hidden="true">
+        <svg viewBox="0 0 200 200">
+          <circle cx="100" cy="100" r="92" fill="#123028"/>
+          <path d="M55 80h80v40a40 40 0 0 1-40 40 40 40 0 0 1-40-40z" fill="#E8DCC8"/>
+          <path d="M135 92h10a14 14 0 0 1 0 28h-12" fill="none" stroke="#E8DCC8" stroke-width="8"/>
+          <ellipse cx="95" cy="82" rx="40" ry="8" fill="#6B4430"/>
+          <path d="M80 60c-6-10 6-14 0-24M100 60c-6-10 6-14 0-24M120 60c-6-10 6-14 0-24" stroke="#1FCB8B" stroke-width="4" fill="none" stroke-linecap="round"/>
+        </svg>
+      </div>
+    </section>
+
+    <section id="menu" class="section">
+      <h2>Today's favourites</h2>
+      <p class="lead">Everything is made in-house, every morning.</p>
+      <div class="cards">
+        <article class="card"><span class="emoji">☕</span><h3>Flat White</h3><p>Double ristretto, silky milk.</p><span class="price">$4.20</span></article>
+        <article class="card"><span class="emoji">🧊</span><h3>Cold Brew</h3><p>Steeped 18 hours, served over ice.</p><span class="price">$4.80</span></article>
+        <article class="card"><span class="emoji">🥐</span><h3>Butter Croissant</h3><p>Baked at 6 am, 27 layers.</p><span class="price">$3.10</span></article>
+        <article class="card"><span class="emoji">🍰</span><h3>Basque Cheesecake</h3><p>Burnt top, creamy middle.</p><span class="price">$5.50</span></article>
+      </div>
+    </section>
+
+    <section id="about" class="section split">
+      <div>
+        <h2>Small shop, big care</h2>
+        <p>We buy green beans directly from three family farms and roast twice a week, so your cup is never older than 7 days. No syrups we wouldn't drink ourselves.</p>
+        <ul class="checks">
+          <li>Direct-trade beans</li>
+          <li>Oat, almond and soy milk at no extra cost</li>
+          <li>Laptop-friendly tables with power outlets</li>
+        </ul>
+      </div>
+      <div class="hours card">
+        <h3>Opening hours</h3>
+        <dl>
+          <dt>Mon – Fri</dt><dd>07:30 – 19:00</dd>
+          <dt>Saturday</dt><dd>08:30 – 18:00</dd>
+          <dt>Sunday</dt><dd>09:00 – 16:00</dd>
+        </dl>
+      </div>
+    </section>
+
+    <section id="reviews" class="section">
+      <h2>What guests say</h2>
+      <div class="cards reviews">
+        <blockquote class="card">“Best flat white in town and they remember your name.”<cite>— Lena, regular</cite></blockquote>
+        <blockquote class="card">“My favourite place to work remotely. Quiet, fast Wi-Fi, great cake.”<cite>— Omar, designer</cite></blockquote>
+        <blockquote class="card">“The cold brew is dangerously good.”<cite>— Priya, student</cite></blockquote>
+      </div>
+    </section>
+
+    <section id="visit" class="section cta">
+      <h2>Come say hi</h2>
+      <p>14 Garden Lane, Springfield · 5 min from the central station</p>
+      <form class="newsletter" onsubmit="event.preventDefault(); this.querySelector('.msg').hidden = false;">
+        <label for="email" class="sr-only">Email</label>
+        <input id="email" type="email" required placeholder="Your email for weekly specials">
+        <button class="btn" type="submit">Subscribe</button>
+        <p class="msg" hidden>Thanks! See you at the counter. ☕</p>
+      </form>
+    </section>
+  </main>
+
+  <footer class="footer">© 2026 Moss &amp; Bean · Demo website made for a portfolio</footer>
+  <script src="script.js"></script>
+</body>
+</html>

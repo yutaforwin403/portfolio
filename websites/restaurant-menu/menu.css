@@ -1,0 +1,45 @@
+:root { --bg:#0A1214; --card:#101B1E; --card2:#142327; --border:#1E3236; --text:#E6F1EF; --muted:#8FA8A5; --accent:#1FCB8B; --warm:#F2A65A; }
+* { box-sizing: border-box; margin: 0; padding: 0; }
+body { font-family: "Segoe UI", system-ui, Roboto, sans-serif; background: var(--bg); color: var(--text); padding-right: 340px; }
+.hero { padding: 40px 5vw 30px; background: radial-gradient(circle at 20% 0%, #1b3a30, transparent 60%); border-bottom: 1px solid var(--border); }
+.brand { display: flex; gap: 10px; align-items: center; font-weight: 700; margin-bottom: 24px; }
+.mark { display: grid; place-items: center; width: 34px; height: 34px; border-radius: 10px; background: #0F3D2E; color: var(--accent); }
+h1 { font-size: 2.6rem; } .hero p { color: var(--muted); }
+.container { padding: 24px 5vw 60px; }
+.toolbar { display: flex; flex-wrap: wrap; gap: 14px; justify-content: space-between; align-items: center; }
+.tabs { display: flex; gap: 4px; background: var(--card); border: 1px solid var(--border); padding: 4px; border-radius: 12px; flex-wrap: wrap; }
+.tabs button { background: none; border: 0; color: var(--muted); padding: 8px 14px; border-radius: 9px; cursor: pointer; font: inherit; }
+.tabs button[aria-selected="true"] { background: var(--accent); color: #04140E; font-weight: 700; }
+.filters { display: flex; gap: 10px; align-items: center; flex-wrap: wrap; }
+#search { background: var(--card2); border: 1px solid var(--border); color: var(--text); border-radius: 10px; padding: 10px 12px; width: 220px; font: inherit; }
+.toggle { display: flex; align-items: center; gap: 6px; color: var(--muted); cursor: pointer; font-size: .92rem; }
+.toggle input { accent-color: var(--accent); width: 16px; height: 16px; }
+.count { color: var(--muted); margin: 18px 0 10px; font-size: .9rem; }
+.menu { display: grid; grid-template-columns: repeat(auto-fill, minmax(280px, 1fr)); gap: 14px; }
+.dish { background: var(--card); border: 1px solid var(--border); border-radius: 14px; padding: 18px; display: flex; flex-direction: column; gap: 8px; transition: border-color .2s; }
+.dish:hover { border-color: var(--accent); }
+.dish-top { display: flex; justify-content: space-between; gap: 10px; } .dish h3 { font-size: 1.05rem; }
+.price { color: var(--accent); font-weight: 700; white-space: nowrap; }
+.dish p { color: var(--muted); font-size: .92rem; flex: 1; }
+.dish-bottom { display: flex; justify-content: space-between; align-items: center; }
+.tags { display: flex; gap: 6px; flex-wrap: wrap; }
+.tag { font-size: .72rem; font-weight: 700; padding: 3px 8px; border-radius: 999px; }
+.tag.veg { background: #0F3D2E; color: var(--accent); } .tag.gf { background: #12304A; color: #5AB8F0; } .tag.hot { background: #3A2412; color: var(--warm); }
+.add { background: var(--card2); color: var(--text); border: 1px solid var(--border); border-radius: 9px; padding: 6px 12px; cursor: pointer; font: inherit; font-weight: 600; }
+.add:hover { background: var(--accent); color: #04140E; }
+.empty { color: var(--muted); padding: 30px 0; }
+.order { position: fixed; top: 0; right: 0; width: 340px; height: 100vh; background: var(--card); border-left: 1px solid var(--border); padding: 24px; display: flex; flex-direction: column; }
+.order-head { display: flex; justify-content: space-between; align-items: center; margin-bottom: 14px; }
+.badge { background: #0F3D2E; color: var(--accent); border-radius: 999px; padding: 2px 10px; font-weight: 700; }
+#order-list { list-style: none; flex: 1; overflow: auto; }
+#order-list li { display: flex; align-items: center; gap: 8px; padding: 10px 0; border-bottom: 1px solid var(--border); font-size: .92rem; }
+.qty { color: var(--accent); font-weight: 700; } .line { margin-left: auto; color: var(--muted); }
+.remove { background: #3A1620; color: #F0607A; border: 0; border-radius: 6px; width: 24px; height: 24px; cursor: pointer; }
+.muted { color: var(--muted); }
+.order-total { display: flex; justify-content: space-between; align-items: center; padding-top: 14px; font-size: 1.1rem; } .order-total strong { color: var(--accent); font-size: 1.5rem; }
+footer { color: var(--muted); text-align: center; padding: 20px; font-size: .85rem; }
+@media (max-width: 900px) {
+  body { padding-right: 0; }
+  .order { position: static; width: auto; height: auto; border-left: 0; border-top: 1px solid var(--border); }
+  #search { width: 100%; } .filters { width: 100%; }
+}

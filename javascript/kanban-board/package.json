@@ -1,0 +1,16 @@
+{
+  "name": "kanban-board",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "description": "Kanban task board in TypeScript with drag & drop and local storage",
+  "scripts": {
+    "build": "tsc",
+    "watch": "tsc --watch",
+    "test": "tsc && node --test dist/tests/*.test.js"
+  },
+  "devDependencies": {
+    "@types/node": "^22.0.0",
+    "typescript": "^5.6.0"
+  }
+}

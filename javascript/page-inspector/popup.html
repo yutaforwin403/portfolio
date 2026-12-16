@@ -1,0 +1,29 @@
+<!DOCTYPE html>
+<html lang="en">
+<head><meta charset="UTF-8"><link rel="stylesheet" href="popup.css"></head>
+<body>
+  <header>
+    <div class="brand"><span class="mark">✓</span> Page Inspector</div>
+    <span id="status" class="pill">Checking…</span>
+  </header>
+  <section class="score-card">
+    <div class="ring" id="ring"><span id="score">–</span></div>
+    <div class="meta">
+      <div class="label">PAGE</div>
+      <div id="title" class="title">–</div>
+      <div id="url" class="url"></div>
+    </div>
+  </section>
+  <section class="stats">
+    <div><strong id="s-words">–</strong><span>words</span></div>
+    <div><strong id="s-read">–</strong><span>min read</span></div>
+    <div><strong id="s-links">–</strong><span>links</span></div>
+    <div><strong id="s-images">–</strong><span>images</span></div>
+  </section>
+  <h2>Issues</h2>
+  <ul id="issues"></ul>
+  <button id="copy">Copy report</button>
+  <script src="analyze.js"></script>
+  <script src="popup.js"></script>
+</body>
+</html>

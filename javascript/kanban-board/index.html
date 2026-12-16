@@ -1,0 +1,31 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Kanban Board</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header class="top">
+    <div class="brand"><span class="mark">▦</span> Kanban Board <span class="pill">● Saved locally</span></div>
+    <div class="progress"><div class="bar"><div id="progress-bar"></div></div><span id="progress-text"></span></div>
+  </header>
+
+  <form id="new-task" class="new-task" autocomplete="off">
+    <input name="title" placeholder="What needs to be done?" aria-label="Task title" required maxlength="120">
+    <select name="priority" aria-label="Priority">
+      <option value="medium">Medium</option><option value="high">High</option><option value="low">Low</option>
+    </select>
+    <input name="tag" placeholder="Tag" aria-label="Tag" class="small">
+    <input name="due" type="date" aria-label="Due date" class="small">
+    <button type="submit">+ Add task</button>
+    <input id="search" type="search" placeholder="Search…" aria-label="Search tasks" class="search">
+    <button type="button" id="clear-done" class="ghost">Clear done</button>
+  </form>
+
+  <main id="columns" class="columns"></main>
+  <div id="toast" role="status" aria-live="polite"></div>
+  <script type="module" src="dist/src/app.js"></script>
+</body>
+</html>

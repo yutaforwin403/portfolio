@@ -1,0 +1,23 @@
+:root { --bg:#0A1214; --card:#101B1E; --card2:#142327; --border:#1E3236; --text:#E6F1EF; --muted:#8FA8A5; --ok:#1FCB8B; --warn:#F2B84B; --bad:#F0607A; }
+* { box-sizing: border-box; margin: 0; padding: 0; }
+body { width: 360px; padding: 16px; background: var(--bg); color: var(--text); font: 13px "Segoe UI", system-ui, Roboto, sans-serif; }
+header { display: flex; justify-content: space-between; align-items: center; margin-bottom: 14px; }
+.brand { display: flex; align-items: center; gap: 8px; font-weight: 700; font-size: 15px; }
+.mark { display: grid; place-items: center; width: 28px; height: 28px; border-radius: 8px; background: #0F3D2E; color: var(--ok); }
+.pill { background: #0F3D2E; color: var(--ok); border-radius: 999px; padding: 3px 10px; font-weight: 700; font-size: 12px; }
+.pill.warn { background: #3A2E12; color: var(--warn); } .pill.bad { background: #3A1620; color: var(--bad); }
+.score-card { display: flex; gap: 14px; align-items: center; background: var(--card); border: 1px solid var(--border); border-radius: 14px; padding: 14px; }
+.ring { width: 64px; height: 64px; border-radius: 50%; display: grid; place-items: center; flex-shrink: 0; }
+.ring span { width: 50px; height: 50px; border-radius: 50%; background: var(--card); display: grid; place-items: center; font-size: 18px; font-weight: 800; }
+.meta { min-width: 0; } .label { color: var(--muted); font-size: 10px; letter-spacing: .08em; }
+.title { font-weight: 700; white-space: nowrap; overflow: hidden; text-overflow: ellipsis; }
+.url { color: var(--muted); font-size: 11px; white-space: nowrap; overflow: hidden; text-overflow: ellipsis; }
+.stats { display: grid; grid-template-columns: repeat(4, 1fr); gap: 8px; margin: 10px 0 14px; }
+.stats div { background: var(--card); border: 1px solid var(--border); border-radius: 10px; padding: 8px; text-align: center; }
+.stats strong { display: block; font-size: 16px; } .stats span { color: var(--muted); font-size: 11px; }
+h2 { font-size: 13px; margin-bottom: 6px; }
+#issues { list-style: none; max-height: 320px; overflow: auto; }
+#issues li { display: flex; gap: 8px; align-items: flex-start; padding: 8px 10px; border-radius: 8px; background: var(--card); margin-bottom: 4px; }
+.dot { width: 8px; height: 8px; border-radius: 50%; margin-top: 4px; flex-shrink: 0; }
+li.error .dot { background: var(--bad); } li.warn .dot { background: var(--warn); } li.ok .dot { background: var(--ok); }
+#copy { width: 100%; margin-top: 10px; padding: 10px; border: 0; border-radius: 10px; background: var(--ok); color: #04140E; font-weight: 700; cursor: pointer; }
