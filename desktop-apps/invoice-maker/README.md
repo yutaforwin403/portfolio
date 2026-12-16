@@ -15,7 +15,7 @@ A small desktop app for freelancers and small businesses: fill in your details, 
 - Input validation (empty items, negative prices, wrong numbers)
 
 ## Tech
-Python · CustomTkinter · ReportLab · pytest. Calculations and PDF output (`invoice.py`) are tested separately from the window (`app.py`).
+Python · CustomTkinter (custom dark theme in `theme.py`) · ReportLab · pytest. Calculations and PDF output (`invoice.py`) are tested separately from the window (`app.py`).
 
 ## How to run
 

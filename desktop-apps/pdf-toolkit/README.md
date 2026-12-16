@@ -10,9 +10,10 @@ A private, offline alternative to online PDF websites: merge, extract, split and
 - **Split** a document into one PDF per page (`report_page-01.pdf` …)
 - **Rotate** all pages by 90°
 - Shows page count for every file; clear error messages for wrong ranges
+- Activity log with timestamps
 
 ## Tech
-Python · CustomTkinter · pypdf · pytest. PDF logic lives in `pdf_tools.py` and is tested separately from the window (`app.py`).
+Python · CustomTkinter (custom dark theme in `theme.py`) · pypdf · pytest. Includes an activity log so users see every action. PDF logic lives in `pdf_tools.py` and is tested separately from the window (`app.py`).
 
 ## How to run
 
