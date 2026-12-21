@@ -33,6 +33,7 @@ Demo projects: QA testing, Python automation, desktop apps, websites and JavaScr
 | [Cafe Landing Page](websites/cafe-landing/) | Responsive one-page site with mobile menu, menu cards, reviews and newsletter form | HTML · CSS · JavaScript |
 | [Appointment Booking System](https://github.com/yutaforwin403/php-booking-system) | Online booking with free-slot picker, validation and an admin panel to confirm/cancel | PHP 8 · SQLite · CSRF/XSS protection |
 | [Restaurant Menu](websites/restaurant-menu/) | Interactive menu with category tabs, diet filters, search and a live order total | HTML · CSS · JavaScript |
+| [Client Approval Form](websites/jotform-approval-form/) | Phone-first Jotform with large approve/revise buttons; one form serves every item through prefilled links | Jotform · custom CSS |
 
 ## JavaScript / TypeScript
 
